@@ -1,0 +1,32 @@
+<html>
+<head>
+<title>School Data</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<header>
+<h1> [andalus learning school] Middle School</h1>
+</header>
+<section>
+<h2>Basic Information</h2>
+<img src="new.jpg" width="300" height="200">
+<br><br>
+School Name: [ِandlus schhol prepatory]
+<br><br> 
+Address: [Giza- cairo - Alex]
+<br><br>  Phone Number: [01096888689] 
+<br><br>  Email: [aminmohamed2014@gmail.com]  
+</section>
+<section>
+<h2>School Activities</h2>  [learning - computer - science - maths - arabic] 
+<br><br>   [another]  
+</section>
+<footer>
+<p>
+School Information &copy; 2025 
+</p> 
+</footer>
+</div> 
+</body>
+</html>
